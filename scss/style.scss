@@ -1,0 +1,227 @@
+$font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,"Helvetica Neue", Arial, sans-serif;
+$page-bg: #f7f8fc;
+$side-bg: #363740;
+$side-text: #a4a6b3;
+$side-text-hover: #dde2ff;
+$side-active-bg: rgba(159, 162, 180, 0.08);
+$side-active-border: #3751ff;
+$card-border: #dfe0eb;
+$card-title: #252733;
+$accent: #3751ff;
+
+
+body {
+  font-family: $font-main;
+  background-color: $page-bg;
+}
+.rounded-circle {
+  border-radius: 50% !important;
+}
+//  SIDE MENU 
+.side-menu {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+  padding: 0;
+  box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.1);
+  background-color: $side-bg !important;
+
+  .menu-header {
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav-link {
+    color: $side-text;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+
+    i {
+      margin-right: 0.75rem;
+      font-size: 1.1rem;
+    }
+
+    &:hover {
+      color: $side-text-hover;
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    &.active {
+      color: #fff;
+      background-color: $side-active-bg;
+      border-left: 3px solid $side-active-border;
+    }
+  }
+}
+
+// MAIN CONTENT 
+main {
+  margin-left: 0;
+  padding-top: 1rem;
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $card-title;
+  }
+
+  img.rounded-circle {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+  }
+}
+
+@media (min-width: 768px) {
+  main {
+    margin-left: 16.666667%;
+  }
+}
+
+@media (min-width: 992px) {
+  main {
+    margin-left: 16.666667%;
+  }
+}
+
+//HEADER
+.header-icon {
+  font-size: 1.1rem;
+  color: #9fa2b4;
+  cursor: pointer;
+
+  &:hover {
+    color: $accent;
+  }
+}
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem; // space between icons
+}
+
+.header-icon {
+  font-size: 1.2rem;
+  color: #9fa2b4;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.header-icon:hover {
+  color: #3751ff;
+}
+
+
+// CARDS
+.card {
+  border: 1px solid $card-border;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+
+  .card-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: $card-title;
+  }
+}
+
+// info cards 
+.info-card {
+  border: 1px solid $card-border;
+  border-radius: 8px;
+  transition: all 0.3s;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  &-highlight {
+    border: 2px solid $accent;
+    background-color: #f8f9ff;
+  }
+
+  .card-body {
+    padding: 1.5rem;
+  }
+
+  .card-subtitle {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .card-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: $card-title;
+  }
+}
+
+// CHART 
+.chart-box {
+  position: relative;
+  height: 250px;
+  width: 100%;
+
+  canvas {
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+// ====== SIDE STATS ======
+.side-stat-row {
+  padding: 0.5rem 0;
+
+  .side-stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $card-title;
+    margin: 0;
+  }
+
+  p {
+    font-size: 0.75rem;
+    margin-bottom: 0.25rem;
+    color: #9fa2b4;
+  }
+}
+
+// LIST ITEMS
+.list-group-item {
+  border-left: none;
+  border-right: none;
+  padding: 1rem 0;
+
+  &:first-child {
+    border-top: none;
+  }
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+// BADGES
+.badge {
+  padding: 0.35rem 0.75rem;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+// MOBILE LAYOUT
+@media (max-width: 767.98px) {
+  .side-menu {
+    position: relative;
+  }
+
+  main {
+    margin-left: 0;
+  }
+}

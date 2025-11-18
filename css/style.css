@@ -1,0 +1,187 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f7f8fc;
+}
+
+.rounded-circle {
+  border-radius: 50% !important;
+}
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 100;
+  padding: 0;
+  box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.1);
+  background-color: #363740 !important;
+}
+.side-menu .menu-header {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.side-menu .nav-link {
+  color: #a4a6b3;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+}
+.side-menu .nav-link i {
+  margin-right: 0.75rem;
+  font-size: 1.1rem;
+}
+.side-menu .nav-link:hover {
+  color: #dde2ff;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.side-menu .nav-link.active {
+  color: #fff;
+  background-color: rgba(159, 162, 180, 0.08);
+  border-left: 3px solid #3751ff;
+}
+
+main {
+  margin-left: 0;
+  padding-top: 1rem;
+}
+main h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #252733;
+}
+main img.rounded-circle {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) {
+  main {
+    margin-left: 16.666667%;
+  }
+}
+@media (min-width: 992px) {
+  main {
+    margin-left: 16.666667%;
+  }
+}
+.header-icon {
+  font-size: 1.1rem;
+  color: #9fa2b4;
+  cursor: pointer;
+}
+.header-icon:hover {
+  color: #3751ff;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.header-icon {
+  font-size: 1.2rem;
+  color: #9fa2b4;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.header-icon:hover {
+  color: #3751ff;
+}
+
+.card {
+  border: 1px solid #dfe0eb;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+.card .card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #252733;
+}
+
+.info-card {
+  border: 1px solid #dfe0eb;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+.info-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.info-card-highlight {
+  border: 2px solid #3751ff;
+  background-color: #f8f9ff;
+}
+.info-card .card-body {
+  padding: 1.5rem;
+}
+.info-card .card-subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.info-card .card-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #252733;
+}
+
+.chart-box {
+  position: relative;
+  height: 250px;
+  width: 100%;
+}
+.chart-box canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.side-stat-row {
+  padding: 0.5rem 0;
+}
+.side-stat-row .side-stat-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #252733;
+  margin: 0;
+}
+.side-stat-row p {
+  font-size: 0.75rem;
+  margin-bottom: 0.25rem;
+  color: #9fa2b4;
+}
+
+.list-group-item {
+  border-left: none;
+  border-right: none;
+  padding: 1rem 0;
+}
+.list-group-item:first-child {
+  border-top: none;
+}
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+.badge {
+  padding: 0.35rem 0.75rem;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+@media (max-width: 767.98px) {
+  .side-menu {
+    position: relative;
+  }
+  main {
+    margin-left: 0;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
